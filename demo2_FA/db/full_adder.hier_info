@@ -1,0 +1,14 @@
+|testbench
+
+
+|testbench|full_adder:dut
+sum <= u2.DB_MAX_OUTPUT_PORT_TYPE
+cout <= u4.DB_MAX_OUTPUT_PORT_TYPE
+cin => u2.IN1
+cin => u3.IN1
+A => u1.IN0
+A => u5.IN0
+B => u1.IN1
+B => u5.IN1
+
+

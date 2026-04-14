@@ -1,0 +1,57 @@
+m255
+K4
+z2
+!s11f vlog 2020.1 2020.02, Feb 28 2020
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dC:/Users/Acer-Swift/Documents/FPGA_DEMO/TO9/Demo1_Xor
+vfull_adder
+Z0 !s110 1776150545
+!i10b 1
+!s100 `e1I?9B_zP49h@4;bCWgE1
+Z1 !s11b Dg1SIo80bB@j0V0VzS_@n1
+IRl>9m>7hK?MDDMSh0?k0A3
+Z2 VDg1SIo80bB@j0V0VzS_@n1
+Z3 dC:/Users/Acer-Swift/Documents/FPGA_DEMO/TO9/demo2_FA
+w1776149746
+8C:/Users/Acer-Swift/Documents/FPGA_DEMO/TO9/demo2_FA/full_adder.v
+FC:/Users/Acer-Swift/Documents/FPGA_DEMO/TO9/demo2_FA/full_adder.v
+!i122 0
+L0 13 19
+Z4 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z5 !s108 1776150545.000000
+!s107 C:/Users/Acer-Swift/Documents/FPGA_DEMO/TO9/demo2_FA/full_adder.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Acer-Swift/Documents/FPGA_DEMO/TO9/demo2_FA/full_adder.v|
+!i113 1
+Z6 o-work work
+Z7 tCvgOpt 0
+vtestbench
+R0
+!i10b 1
+!s100 6YLJV>Hlf:`BKme@OCVNF2
+R1
+IeX=ZT9UQbc1lEB^gmGR=03
+R2
+R3
+w1776150312
+8C:/Users/Acer-Swift/Documents/FPGA_DEMO/TO9/demo2_FA/testbench.v
+FC:/Users/Acer-Swift/Documents/FPGA_DEMO/TO9/demo2_FA/testbench.v
+!i122 1
+L0 3 34
+R4
+r1
+!s85 0
+31
+R5
+!s107 C:/Users/Acer-Swift/Documents/FPGA_DEMO/TO9/demo2_FA/testbench.v|
+!s90 -reportprogress|300|-work|work|-stats=none|C:/Users/Acer-Swift/Documents/FPGA_DEMO/TO9/demo2_FA/testbench.v|
+!i113 1
+R6
+R7
