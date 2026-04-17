@@ -1,7 +1,0 @@
-vsim work.testbench
-# vsim work.testbench 
-# Start time: 15:30:30 on Apr 14,2026
-# Loading work.testbench
-# Loading work.full_adder
-# End time: 15:30:40 on Apr 14,2026, Elapsed time: 0:00:10
-# Errors: 0, Warnings: 1
